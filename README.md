@@ -20,7 +20,12 @@ Plug 'pra1rie/nero.vim'
 
 ## Configuration
 
-Highlight brackets and commas as operators with:
+Enable highlighting operators:
+```
+let g:nero_highlight_operators=1
+```
+
+Enable highlight brackets and commas as operators:
 ```
 let g:nero_highlight_separators=1
 ```

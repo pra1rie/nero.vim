@@ -27,7 +27,10 @@ syn keyword neroBuiltin  range \contains split write_file read_file
 syn match   neroVariable '\<\h\w*\>'
 syn match   neroFunction '\<\h\w*\>\s*\ze('
 
-syn match neroOperator '[\=\!\+\-\*\/\%\&\|\<\>\~\^]'
+if get(g:, 'nero_highlight_operators', 0)
+    syn match neroOperator '[\=\!\+\-\*\/\%\&\|\<\>\~\^]'
+endif
+
 if get(g:, 'nero_highlight_separators', 0)
     syn match neroOperator '[{}()\[\]\,\.]'
 endif
